@@ -1,0 +1,17 @@
+繁中字幕工具包（zh-tw-subtitle-kit）
+Copyright 2026 上架說清楚文案
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This project uses, but does not vendor, the following third-party software.
+Each remains under its own license; install them from the packages listed
+in requirements.txt.
+
+- faster-whisper (MIT)
+- OpenCC via opencc-python-reimplemented (MIT; conversion profile s2twp)
+- av (the PyAV project; a pinned build of FFmpeg bindings)
+- Scrapling, only for the optional scrape_to_csv.py helper
+
+No audio, video, speech models, or third-party media are distributed in
+this repository. Whisper model weights are downloaded by faster-whisper
+to the user's own machine on first run.

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>上架說清楚文案｜繁中字幕、資料整理、商品文案</title>
+  <meta name="description" content="上架說清楚文案提供繁體中文字幕、小量公開網頁資料整理，以及商品文案整理。先說明流程與你需要準備的資料。請透過你找到我的平台聯繫。">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://smile3156-cell.github.io/zh-tw-subtitle-kit/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>
+    :root {
+      --paper: #f4efe6;
+      --paper-2: #ebe4d6;
+      --ink: #1a1714;
+      --ink-soft: #4a433c;
+      --rule: #d4cbb8;
+      --seal: #9c2f24;
+      --seal-soft: #f3e4df;
+      --max: 42rem;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Source Han Sans TC", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Heiti TC", sans-serif;
+      font-size: 1.0625rem;
+      line-height: 1.7;
+    }
+    a { color: var(--seal); text-underline-offset: 0.18em; }
+    a:hover { color: var(--ink); }
+    a:focus-visible { outline: 2px solid var(--seal); outline-offset: 3px; }
+    .wrap { width: min(var(--max), calc(100% - 2.5rem)); margin: 0 auto; }
+    header {
+      padding: 3.25rem 0 2.25rem;
+      border-bottom: 1px solid var(--rule);
+    }
+    .brand-en {
+      margin: 0 0 0.85rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-size: 0.72rem;
+      color: var(--ink-soft);
+    }
+    h1 {
+      margin: 0;
+      font-family: "Source Han Serif TC", "Noto Serif TC", "PMingLiU", "Songti TC", "Times New Roman", serif;
+      font-weight: 700;
+      font-size: clamp(1.85rem, 4vw, 2.5rem);
+      letter-spacing: 0.06em;
+      line-height: 1.25;
+    }
+    .tagline {
+      margin: 1rem 0 0;
+      max-width: 36rem;
+      color: var(--ink-soft);
+    }
+    nav {
+      margin-top: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem 1.25rem;
+      font-size: 0.92rem;
+    }
+    nav a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--rule); }
+    nav a:hover { border-bottom-color: var(--seal); color: var(--seal); }
+    main { padding: 2.5rem 0 3.5rem; }
+    section { padding: 1.75rem 0; border-bottom: 1px solid var(--rule); }
+    section:last-of-type { border-bottom: 0; }
+    h2 {
+      margin: 0 0 0.85rem;
+      font-family: "Source Han Serif TC", "Noto Serif TC", "PMingLiU", "Songti TC", serif;
+      font-size: 1.45rem;
+      letter-spacing: 0.04em;
+    }
+    h3 {
+      margin: 1.25rem 0 0.4rem;
+      font-size: 0.95rem;
+      letter-spacing: 0.08em;
+      color: var(--seal);
+      font-weight: 700;
+    }
+    p { margin: 0.7rem 0; }
+    ul { margin: 0.4rem 0 0.8rem; padding-left: 1.2rem; }
+    li { margin: 0.28rem 0; }
+    .note {
+      background: var(--seal-soft);
+      border-left: 3px solid var(--seal);
+      padding: 0.85rem 1rem;
+      margin: 1rem 0 0;
+    }
+    .note p { margin: 0; }
+    footer {
+      border-top: 1px solid var(--rule);
+      padding: 1.75rem 0 2.75rem;
+      color: var(--ink-soft);
+      font-size: 0.88rem;
+    }
+    footer p { margin: 0.35rem 0; }
+    .en {
+      margin-top: 2.5rem;
+      padding-top: 1.75rem;
+      border-top: 1px dashed var(--rule);
+    }
+    .en h2 { font-size: 1.2rem; letter-spacing: 0.02em; }
+    .en p, .en li { line-height: 1.65; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <p class="brand-en">Jarvis Studio</p>
+      <h1>上架說清楚文案</h1>
+      <p class="tagline">把商品說清楚，把聲音寫成看得懂的繁中字幕，也幫忙整理小量公開網頁資料。這是一份免費作品集，說明服務怎麼進行、你需要準備什麼。</p>
+      <nav aria-label="本頁目錄">
+        <a href="#subtitles">繁中字幕</a>
+        <a href="#scraping">資料整理</a>
+        <a href="#copy">商品文案</a>
+        <a href="#kit">開源工具</a>
+        <a href="#contact">聯繫方式</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="subtitles">
+      <h2>繁體中文字幕</h2>
+      <p>把你的音訊或影片做成繁體中文（台灣用語）SRT 字幕。先用本機工具產出草稿，再由人工逐句聽打校對後交件。</p>
+      <h3>進行方式</h3>
+      <ul>
+        <li>你提供檔案與下面列出的資料。</li>
+        <li>我先免費做前 20 秒樣品，讓你看過草稿風格與時間軸。</li>
+        <li>你確認後，再做全片：本機轉寫草稿 → 人工逐句校對 → 交付 SRT。若需要把字幕燒進影片，請事先說明。</li>
+      </ul>
+      <h3>請你準備</h3>
+      <ul>
+        <li>音訊或影片檔（例如 mp4、mp3、wav）。</li>
+        <li>主要語言，以及是否有中英夾雜。</li>
+        <li>專有名詞表（人名、地名、品牌、術語），若有的話。</li>
+        <li>說話者人數，以及是否需要分開標示說話者（需人工處理）。</li>
+        <li>期望格式：SRT，或是否要燒進影片。</li>
+      </ul>
+      <div class="note">
+        <p>草稿工具在雙人對話、插話重疊、中英夾雜，以及專有名詞上比較容易出錯；有背景音樂或雜音時，預期會更吃力。工具不會自動分開說話者。交件會經過人工校對，但<strong>不會用任何準確率百分比作為承諾</strong>。先看 20 秒免費樣品，再決定要不要做全片。</p>
+      </div>
+    </section>
+
+    <section id="scraping">
+      <h2>小量網頁資料整理／爬蟲</h2>
+      <p>把公開網頁上的表格或清單，整理成你能用的 CSV 或試算表。只做小量、公開頁面的整理，不做大規模採集。</p>
+      <h3>進行方式</h3>
+      <ul>
+        <li>先確認目標頁面公開可讀，並遵守該站的 robots.txt 與服務條款。</li>
+        <li>依你指定的欄位抓取、清理，再交給你核對。</li>
+        <li>每頁之間會留間隔，不包含登入後才能看的內容。</li>
+      </ul>
+      <h3>請你準備</h3>
+      <ul>
+        <li>目標網址，以及一兩個示例頁。</li>
+        <li>需要的欄位名稱，最好附一列你理想中的表格範例。</li>
+        <li>大約要幾頁、幾筆，以及是否包含分頁。</li>
+      </ul>
+      <div class="note">
+        <p>不處理需登入、驗證碼或付費牆的內容，也不抓個人資料。主要靠 JavaScript 才出現的頁面，公開腳本尚未驗證。合併儲存格的表格可能要手動整理。開始前會再對一次該站條款。</p>
+      </div>
+    </section>
+
+    <section id="copy">
+      <h2>商品文案</h2>
+      <p>把你已經有的商品資料，整理成可直接貼上賣場或官網的繁體中文文案。只做一件事：把商品說清楚。不拍攝、不修圖、不代上架、不跑廣告，也不保證比較好賣或通過平台審核。</p>
+      <h3>進行方式</h3>
+      <ul>
+        <li>依你提供的事實撰寫標題、賣點、介紹與規格欄位建議。</li>
+        <li>缺的資料會標「待補」，不編造規格、數字或功效。</li>
+        <li>暫不承接醫療或療效宣稱、投資獲利保證，以及需要登入你商店後台的工作。</li>
+      </ul>
+      <h3>請你準備</h3>
+      <ul>
+        <li>商品名稱、規格、材質、尺寸、內容物、保固與出貨等真實資料。</li>
+        <li>照片、型錄或商品頁連結（可選，但有助於對齊描述）。</li>
+        <li>要上架的平台（例如蝦皮、官網），以及希望的語氣。</li>
+      </ul>
+      <p>不需要提供商店帳號或密碼。</p>
+    </section>
+
+    <section id="kit">
+      <h2>開源字幕工具</h2>
+      <p>字幕草稿使用的本機工具已開源，授權為 Apache-2.0。你可以在自己的電腦把音訊或影片轉成繁體中文 SRT 草稿（faster-whisper + OpenCC <code>s2twp</code>）。倉庫裡沒有語音模型、也沒有音訊或影片檔。</p>
+      <p><a href="https://github.com/smile3156-cell/zh-tw-subtitle-kit">github.com/smile3156-cell/zh-tw-subtitle-kit</a></p>
+    </section>
+
+    <section id="contact">
+      <h2>聯繫方式</h2>
+      <p>請透過你找到我的平台與我聯繫。這個頁面不公開電子郵件、電話或 LINE。</p>
+      <p>本頁沒有客戶見證，也不列出成交數字或客戶標誌。</p>
+    </section>
+
+    <section class="en" lang="en" id="en">
+      <h2>English</h2>
+      <p>Jarvis Studio / 上架說清楚文案 is a small practice for Traditional Chinese (Taiwan) work: captions, light public-page data cleanup, and product listing copy. The aim is to say things clearly, not to over-promise.</p>
+      <p>For captions, a first 20-second sample is free. The draft is made locally, then proofread line by line. The tool can struggle with two speakers, mixed English, and proper nouns; no accuracy percentage is promised.</p>
+      <p>Data work covers small public pages only, respects robots.txt, and does not log in or collect personal data. Listing copy is written from the facts you supply; missing details are marked as such, never invented. Please contact me through the platform where you found me. This page does not list an email, phone number, or LINE ID.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>上架說清楚文案 · Jarvis Studio</p>
+      <p>開源工具以 Apache License 2.0 釋出。</p>
+      <p>© 2026</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,7 @@
+# Direct dependencies for the scripts in this repository.
+# av must stay below 17: av 19 is incompatible with faster-whisper 1.2.1
+# (it raises metadata_errors). This pin was tested with the scripts here.
+av==16.1.0
+faster-whisper==1.2.1
+opencc-python-reimplemented==0.1.7
+scrapling[fetchers]==0.5.2

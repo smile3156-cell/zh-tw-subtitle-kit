@@ -1,0 +1,30 @@
+.venv/
+.venvkit/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+credentials*
+secrets*
+
+# Models, caches, and media (never commit these)
+models/
+*.onnx
+*.onnx.json
+*.wav
+*.mp3
+*.mp4
+*.m4a
+*.flac
+*.aac
+.cache/
+.huggingface/
+
+# Local outputs
+*.srt
+*.csv
+!requirements.txt
